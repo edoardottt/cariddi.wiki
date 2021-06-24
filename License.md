@@ -1,1 +1,1 @@
-License
+[Here you can find the cariddi License](https://github.com/edoardottt/cariddi/blob/main/LICENSE)
