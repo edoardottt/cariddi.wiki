@@ -17,5 +17,9 @@
   - `cat urls | cariddi -cache` (Use the .cariddi_cache folder as cache)
   - `cat urls | cariddi -t 5` (Set the timeout for the requests)
   - `cat urls | cariddi -intensive` (Crawl searching for resources matching 2nd level domain)
+  - `cat urls | cariddi -rua` (Use a random browser user agent on every request)
+  - `cat urls | cariddi -proxy http://127.0.0.1:8080` (Set a Proxy to be used (http and socks5 supported))
 
-  - For Windows use `powershell.exe -Command "cat urls | .\cariddi.exe"`
+  - For Windows:
+  	- use `powershell.exe -Command "cat urls | .\cariddi.exe"` inside the Command prompt
+  	- or just `cat urls | cariddi.exe` using PowerShell
