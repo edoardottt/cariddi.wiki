@@ -16,3 +16,9 @@ To make cariddi working fine with Burpsuite you have also to trust the certifica
 - `sudo c_rehash .`
 
 Source: [Trust Burp Proxy certificate in Debian/Ubuntu](https://nomanualentry.org/post/131622268103/trust-burp-proxy-certificate-in-debianubuntu)
+
+After these steps, in order to use cariddi with Burpsuite you have to:
+1. Open Burpsuite, making sure that the proxy is listening.
+2. Use cariddi with the flag `-proxy http://127.0.0.1:8080`.
+
+You will see that requests and responses will be logged in Burpsuite.
