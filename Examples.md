@@ -18,7 +18,15 @@
   - `cat urls | cariddi -t 5` (Set the timeout for the requests)
   - `cat urls | cariddi -intensive` (Crawl searching for resources matching 2nd level domain)
   - `cat urls | cariddi -rua` (Use a random browser user agent on every request)
-  - `cat urls | cariddi -proxy http://127.0.0.1:8080` (Set a Proxy to be used (http and socks5 supported))
+  - `cat urls | cariddi -proxy http://127.0.0.1:8080` (Set a Proxy, http and socks5 supported)
+  - `cat urls | cariddi -headers "Cookie: auth=admin;type=2;; X-Custom: customHeader"`
+  - `cat urls | cariddi -headersfile headers.txt` (Read from an external file custom headers)
+  - `cat urls | cariddi -err` (Hunt for errors in websites)
+  - `cat urls | cariddi -info` (Hunt for useful informations in websites)
+  - `cat urls | cariddi -debug` (Print debug information while crawling)
+  - `cat urls | cariddi -ua "Custom User Agent"` (Use a custom User Agent)
+  - `cat urls | cariddi -json` (Print the output as JSON in stdout)
+  - `cat urls | cariddi -json | jq .` (Pipe the JSON output into jq)
 
   - For Windows:
   	- use `powershell.exe -Command "cat urls | .\cariddi.exe"` inside the Command prompt
