@@ -4,6 +4,7 @@ Welcome to the cariddi wiki!
 - [Get Started](https://github.com/edoardottt/cariddi/wiki/Get-Started)
 - [Contributors](https://github.com/edoardottt/cariddi/wiki/Contributors)
 - [Examples](https://github.com/edoardottt/cariddi/wiki/Examples)
+- [BurpSuite Integration](https://github.com/edoardottt/cariddi/wiki/BurpSuite-Integration)
 - [Contributing](https://github.com/edoardottt/cariddi/wiki/Contributing)
 - [License](https://github.com/edoardottt/cariddi/wiki/License)
 
